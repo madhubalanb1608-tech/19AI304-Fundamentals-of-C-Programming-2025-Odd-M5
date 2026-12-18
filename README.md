@@ -38,8 +38,10 @@
   - **Step 11.2:** Print the swapped values (affects actual parameters).
 ### Step 12: 
   Stop
-# Program:
-# Output:
+# Program:<img width="1240" height="617" alt="Screenshot 2026-12-18 194357" src="https://github.com/user-attachments/assets/13fa37dd-5301-438b-b41b-7df7f488e6f2" />
+
+# Output:<img width="1240" height="617" alt="Screenshot 2026-12-18 194357" src="https://github.com/user-attachments/assets/a17f486a-2479-49cf-b1b2-776401b82243" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -76,8 +78,10 @@
  - **Step 9.2:** Otherwise, return `fibo(x - 1) + fibo(x - 2)`.  
 ### Step 10:
   Stop
-# Program:
-# Output:
+# Program:<img width="1226" height="647" alt="Screenshot 2026-12-18 194554" src="https://github.com/user-attachments/assets/97c83c4e-5aeb-4eee-b020-cfdd9518bf78" />
+
+# Output:<img width="1226" height="647" alt="Screenshot 2026-12-18 194554" src="https://github.com/user-attachments/assets/393b410e-f67d-43b7-9228-5ce6e24622ba" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -118,8 +122,10 @@ Thus, the program was implemented and executed successfully, and the required ou
   - **Step 11.4:** Recursively call `printEvenOdd(cur + 2, limit)` to print the next number.
 ### Step 12:
   Stop
-# Program:
-# Output:
+# Program:<img width="1313" height="645" alt="Screenshot 2026-12-18 194745" src="https://github.com/user-attachments/assets/8d5e06fe-5c94-4980-b178-3c47e0e00c42" />
+
+# Output:<img width="1313" height="645" alt="Screenshot 2026-12-18 194745" src="https://github.com/user-attachments/assets/9724c923-1705-46fb-9b05-c5e4a57ed81c" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -160,8 +166,10 @@ Thus, the program was implemented and executed successfully, and the required ou
   Call `free(ptr);` to release the memory allocated by `calloc()`.
 ### Step 11:
   Stop
-# Program:
-# Output:
+# Program:<img width="1210" height="621" alt="Screenshot 2026-12-18 194922" src="https://github.com/user-attachments/assets/c3d13401-0c25-4f4a-ad8b-cc6f355fbc12" />
+
+# Output:<img width="1210" height="621" alt="Screenshot 2026-12-18 194922" src="https://github.com/user-attachments/assets/67bbd043-51ba-4ebc-9b8e-75003502657c" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -196,7 +204,9 @@ Thus, the program was implemented and executed successfully, and the required ou
   Return to the `main()` function after displaying the array.
 ### Step 10:
   Stop
-# Program:
-# Output:
+# Program:<img width="1422" height="627" alt="Screenshot 2026-12-18 195121" src="https://github.com/user-attachments/assets/399ee3c4-8a5b-4cc2-9488-babe979a558e" />
+
+# Output:<img width="1422" height="627" alt="Screenshot 2026-12-18 195121" src="https://github.com/user-attachments/assets/7c49e4cc-6700-41dd-836c-dc3413cfac16" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
